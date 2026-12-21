@@ -60,6 +60,7 @@ class MainActivity : AppCompatActivity() {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
         }
+
         // RecyclerView
         rvSuperHeroes = findViewById(R.id.superhero_list)
         rvSuperHeroes.layoutManager = LinearLayoutManager(this)
